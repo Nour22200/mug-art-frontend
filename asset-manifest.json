@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/mug-art-frontend/static/css/main.d820422e.css",
+    "main.js": "/mug-art-frontend/static/js/main.d7803329.js",
+    "static/media/background.jpeg": "/mug-art-frontend/static/media/background.bc61ebf630c31018c4dc.jpeg",
+    "static/media/mug1.jpeg": "/mug-art-frontend/static/media/mug1.17b3e4a5650a7586f6f3.jpeg",
+    "static/media/mug3.jpeg": "/mug-art-frontend/static/media/mug3.f6e23ac23a89dc789ac9.jpeg",
+    "static/media/mug2.jpeg": "/mug-art-frontend/static/media/mug2.f0f9ed59f5987aeae67c.jpeg",
+    "static/media/mug10.jpeg": "/mug-art-frontend/static/media/mug10.2ecf00cbe314285c8003.jpeg",
+    "static/media/mug7.jpeg": "/mug-art-frontend/static/media/mug7.ba586c020f0d24eb61a1.jpeg",
+    "static/media/mug11.jpeg": "/mug-art-frontend/static/media/mug11.d63f68ca9ec646ff69a3.jpeg",
+    "static/media/mug8.jpeg": "/mug-art-frontend/static/media/mug8.9a59e90081f64f4435f9.jpeg",
+    "static/media/mug4.jpeg": "/mug-art-frontend/static/media/mug4.be4ca8487a3e6607a1a4.jpeg",
+    "static/media/mug5.jpeg": "/mug-art-frontend/static/media/mug5.82b87a526931389ef59b.jpeg",
+    "static/media/mug6.jpeg": "/mug-art-frontend/static/media/mug6.675ac3c7f457e80fa7de.jpeg",
+    "static/media/mug9.jpeg": "/mug-art-frontend/static/media/mug9.efb9e914071bb80fe075.jpeg",
+    "index.html": "/mug-art-frontend/index.html",
+    "main.d820422e.css.map": "/mug-art-frontend/static/css/main.d820422e.css.map",
+    "main.d7803329.js.map": "/mug-art-frontend/static/js/main.d7803329.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d820422e.css",
+    "static/js/main.d7803329.js"
+  ]
+}
